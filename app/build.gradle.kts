@@ -19,7 +19,9 @@ android {
     namespace = "com.nicos.map_compose_showcase"
     buildToolsVersion = "37.0.0"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
@@ -65,7 +67,7 @@ android {
 
 kotlin {
     compilerOptions {
-        languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_4
+        languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_5
         jvmTarget = JvmTarget.fromTarget("21")
         freeCompilerArgs = listOf("-XXLanguage:+PropertyParamAnnotationDefaultTargetMode")
     }
@@ -82,6 +84,8 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.compose.runtime.livedata)
     implementation(libs.androidx.hilt.navigation.compose)
+    // Temporary solution for Hilt until the issue is resolved
+    ksp(libs.kotlin.metadata.jvm)
     // Google Map Compose
     implementation(libs.android.google.map.compose)
     // Hilt
