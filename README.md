@@ -88,7 +88,7 @@ This project is built with **[Kotlin](https://kotlinlang.org/docs/getting-starte
 - **Google Maps Version:** **9.0.1**
 - **Target SDK:** **37**
 - **Minimum SDK:** **28**
-- **Kotlin Version:** **2.4.20**
+- **Kotlin Version:** **2.5.0**
 - **Gradle Version:** **9.4.1**
 
 ## 📚 References
