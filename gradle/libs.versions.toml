@@ -14,7 +14,7 @@ kspVersion = "2.3.15"
 composeVersion = "1.13.1"
 material3Version = "1.5.0"
 hiltNavigationCompose = "1.4.0"
-googleMapComposeVersion = "9.0.0"
+googleMapComposeVersion = "9.0.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
