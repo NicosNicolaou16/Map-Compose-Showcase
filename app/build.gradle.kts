@@ -84,6 +84,8 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.androidx.compose.runtime.livedata)
     implementation(libs.androidx.hilt.navigation.compose)
+    // Temporary solution for Hilt until the issue is resolved
+    ksp(libs.kotlin.metadata.jvm)
     // Google Map Compose
     implementation(libs.android.google.map.compose)
     // Hilt
