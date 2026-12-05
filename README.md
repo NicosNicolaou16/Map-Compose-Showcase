@@ -89,7 +89,7 @@ This project is built with **[Kotlin](https://kotlinlang.org/docs/getting-starte
 - **Target SDK:** **37**
 - **Minimum SDK:** **28**
 - **Kotlin Version:** **2.5.0**
-- **Gradle Version:** **9.4.1**
+- **AGP Version:** **9.5.3**
 
 ## 📚 References
 
